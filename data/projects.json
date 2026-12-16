@@ -870,6 +870,25 @@
         "Evaluation and training"
       ],
       "readmeUrl": "https://github.com/hqhq1025/awesome-computer-use-ecosystem#independent-runtimes-and-applications"
+    },
+    {
+      "name": "Touchdown",
+      "url": "https://github.com/Rsjii/touchdown",
+      "ecosystem": "Independent Runtimes and Applications",
+      "description": "Desktop agent for Windows 11 that plans with Codex or Claude Code, acts through UI Automation, and uses local checks to judge each result.",
+      "tags": [
+        "Windows",
+        "Desktop application",
+        "MCP",
+        "CLI",
+        "Python",
+        "MIT"
+      ],
+      "capabilities": [
+        "Desktop agents and workspaces",
+        "Desktop execution"
+      ],
+      "readmeUrl": "https://github.com/hqhq1025/awesome-computer-use-ecosystem#independent-runtimes-and-applications"
     }
   ]
 }
