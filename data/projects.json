@@ -702,6 +702,27 @@
       "readmeUrl": "https://github.com/hqhq1025/awesome-computer-use-ecosystem#independent-runtimes-and-applications"
     },
     {
+      "name": "SpaceO",
+      "url": "https://github.com/ParthJadhav/SpaceO",
+      "ecosystem": "Independent Runtimes and Applications",
+      "description": "Runs Mac apps on separate virtual displays and exposes Accessibility controls, input and screenshots to agents through MCP or a CLI.",
+      "tags": [
+        "macOS",
+        "Desktop execution",
+        "Accessibility",
+        "MCP",
+        "CLI",
+        "Swift",
+        "MIT"
+      ],
+      "capabilities": [
+        "Desktop agents and workspaces",
+        "Desktop execution",
+        "Accessibility and semantic grounding"
+      ],
+      "readmeUrl": "https://github.com/hqhq1025/awesome-computer-use-ecosystem#independent-runtimes-and-applications"
+    },
+    {
       "name": "Windows-MCP",
       "url": "https://github.com/CursorTouch/Windows-MCP",
       "ecosystem": "Independent Runtimes and Applications",
