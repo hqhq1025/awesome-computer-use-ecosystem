@@ -396,6 +396,7 @@ and source below. They are reading resources, not separate project entries.
     recoverable state, progress verification, evaluation, and independent
     auditing.
   - `Desktop` `CLI` `Evaluation` `Long-running agents`
+  - [Ergo](https://github.com/tudor-22/Ergo) - Local-first desktop AI workspace for chat, coding, deep research and browser automation, running local or cloud models with computer use, persistent memory and MCP support. - `macOS` `Agent workspace` `Desktop application` `MCP` `Apache-2.0`
 
 ## Scope and Inclusion Criteria
 
