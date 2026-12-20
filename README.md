@@ -76,6 +76,7 @@ or the independent group; capabilities provide cross-links.
 | Desktop sandboxes and virtualization | [CUA](https://github.com/trycua/cua), [E2B Desktop](https://github.com/e2b-dev/desktop), [Lume](https://github.com/trycua/cua/tree/main/libs/lume) | Local versus hosted environments, isolation, provisioning, screen streaming |
 | Activity history and memory | [screenpipe](https://github.com/screenpipe/screenpipe) | Capture, search, agent context, privacy and source-available licensing |
 | Reference implementations | [Anthropic Linux demo](https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-demo), [Anthropic macOS example](https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-best-practices) | Model-tool loop and debugging examples, not complete production products |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. |
 
 See [selection evidence and dated repository stars](docs/desktop-selection.md)
 for installation, maintenance, and licensing caveats. Stars belong to repositories,
