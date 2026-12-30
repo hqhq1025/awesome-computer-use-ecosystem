@@ -870,6 +870,26 @@
         "Evaluation and training"
       ],
       "readmeUrl": "https://github.com/hqhq1025/awesome-computer-use-ecosystem#independent-runtimes-and-applications"
+    },
+    {
+      "name": "Jester",
+      "url": "https://github.com/Projectmonetspace/Jester",
+      "ecosystem": "Independent Runtimes and Applications",
+      "description": "Assistant that operates Windows, Linux and Android apps using accessibility trees and screenshots, with approval before sending, buying or deleting.",
+      "tags": [
+        "Windows",
+        "Linux",
+        "Android",
+        "Desktop application",
+        "Accessibility",
+        "Python",
+        "Kotlin",
+        "Apache-2.0"
+      ],
+      "capabilities": [
+        "Desktop agents and workspaces"
+      ],
+      "readmeUrl": "https://github.com/hqhq1025/awesome-computer-use-ecosystem#independent-runtimes-and-applications"
     }
   ]
 }
