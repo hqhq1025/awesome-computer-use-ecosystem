@@ -338,6 +338,10 @@ and source below. They are reading resources, not separate project entries.
     control, and system tools, with documented client integration, authentication, and tool restrictions.
   - `Windows` `MCP` `Accessibility` `Python` `MIT`
 
+
+- [ru-skydive](https://github.com/uniteonline/ru-open-skydive)
+  - Native Rust + Tauri v2 Windows 10/11 autonomous desktop agent (`84.5%` Official Mean on Microsoft WAA 154 tasks, single-pass raw JSON published) and standalone stdio MCP server (`ru-skydive-mcp.exe`) exposing COM UIA, 40ms offline Cyrillic/Latin PP-OCRv5, zero-focus-steal background mode (`CreateDesktopW`), and local banking/password PrivacyGuard.
+  - `Windows` `MCP` `Agent Skills` `Accessibility` `OCR` `Rust` `MIT`
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp)
   - Official Playwright MCP server for agents that operate Chromium, Firefox,
     and WebKit through structured accessibility snapshots and deterministic
