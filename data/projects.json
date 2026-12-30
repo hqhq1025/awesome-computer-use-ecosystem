@@ -870,6 +870,23 @@
         "Evaluation and training"
       ],
       "readmeUrl": "https://github.com/hqhq1025/awesome-computer-use-ecosystem#independent-runtimes-and-applications"
+    },
+    {
+      "name": "TickCUA",
+      "url": "https://huggingface.co/sungguk/TickCUA-0.2M",
+      "ecosystem": "Independent Runtimes and Applications",
+      "description": "Trains and evaluates a screen agent that remembers a brief alert and opens the correct report after a fixed-column job list reorders.",
+      "tags": [
+        "Chromium",
+        "Evaluation",
+        "Training",
+        "Python",
+        "MIT"
+      ],
+      "capabilities": [
+        "Evaluation and training"
+      ],
+      "readmeUrl": "https://github.com/hqhq1025/awesome-computer-use-ecosystem#independent-runtimes-and-applications"
     }
   ]
 }

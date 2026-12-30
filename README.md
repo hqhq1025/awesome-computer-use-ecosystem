@@ -94,7 +94,7 @@ not individual SDKs or subdirectories, and do not establish adoption or reliabil
 | GUI testing and assertions | [Midscene](https://github.com/web-infra-dev/midscene), [Playwright CLI](https://github.com/microsoft/playwright-cli) |
 | Memory and history | [screenpipe](https://github.com/screenpipe/screenpipe), [Open Codex Computer History](https://github.com/hqhq1025/open-codex-computer-history), [OpenClaw Logbook](https://github.com/openclaw/openclaw/tree/main/extensions/logbook) |
 | Demonstration and replay | [Open Codex Record & Replay](https://github.com/hqhq1025/open-codex-record-and-replay), [OpenClaw CUA Provider](https://github.com/openclaw/openclaw/tree/main/extensions/cua-computer) |
-| Evaluation and training | [CUA](https://github.com/trycua/cua), [CUA Bench](https://github.com/trycua/cua/tree/main/cua-bench), [LongHorizon Harness](https://github.com/AMAP-ML/LongHorizon-Harness) |
+| Evaluation and training | [CUA](https://github.com/trycua/cua), [CUA Bench](https://github.com/trycua/cua/tree/main/cua-bench), [LongHorizon Harness](https://github.com/AMAP-ML/LongHorizon-Harness), [TickCUA](https://huggingface.co/sungguk/TickCUA-0.2M) |
 | Compatibility bridges | [Kimi Computer Use](https://github.com/songkeys/kimi-computer-use) |
 | Reverse engineering and clean-room research | [Codex Computer Use Reverse Engineering Lab](https://github.com/hqhq1025/codex-computer-use-lab), [Kimi Computer Use Reverse Engineering Lab](https://github.com/hqhq1025/kimi-computer-use-lab), [Open ZCode Computer Use](https://github.com/hqhq1025/open-zcode-computer-use) |
 
@@ -396,6 +396,11 @@ and source below. They are reading resources, not separate project entries.
     recoverable state, progress verification, evaluation, and independent
     auditing.
   - `Desktop` `CLI` `Evaluation` `Long-running agents`
+
+- [TickCUA](https://huggingface.co/sungguk/TickCUA-0.2M)
+  - Trains and evaluates a screen agent that remembers a brief alert and
+    opens the correct report after a fixed-column job list reorders.
+  - `Chromium` `Evaluation` `Training` `Python` `MIT`
 
 ## Scope and Inclusion Criteria
 
